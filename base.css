@@ -100,3 +100,8 @@ img{max-width:100%}
 
 .byline{margin-top:14px;font-size:14px;line-height:1.55;color:var(--muted);max-width:260px}
 @media(max-width:900px){.byline{max-width:none}}
+
+@media(max-width:900px){
+ .logos{display:grid !important;grid-template-columns:1fr 1fr;gap:34px 20px !important;justify-items:center;align-items:center}
+ .logos img{transform:none !important;max-width:100%;object-fit:contain;zoom:.85}
+}
