@@ -109,3 +109,9 @@ img{max-width:100%}
  .logos .br{display:none !important}
  .logos img{transform:none !important;zoom:.62;scroll-snap-align:start}
 }
+
+.about-photo{margin-top:28px;width:100%;max-width:300px;height:auto;border-radius:6px;display:block}
+.kgrid{display:grid;grid-template-columns:1fr 340px;gap:72px;padding:72px 48px 88px;max-width:1100px}
+.kgrid .legal{padding:0;max-width:none}
+.kgrid img{width:100%;height:auto;border-radius:6px;margin-top:8px}
+@media(max-width:900px){.about-photo{max-width:100%}.kgrid{grid-template-columns:1fr;gap:32px;padding:48px 24px 64px}.kgrid img{order:-1;max-width:260px}}
