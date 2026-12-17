@@ -88,3 +88,7 @@ img{max-width:100%}
 .qdots .dot{width:8px;height:8px;border-radius:50%;border:0;background:#d6d1c9;cursor:pointer;padding:0}
 .qdots .dot.on{background:var(--accent)}
 @media(max-width:900px){.slider{grid-template-columns:1fr;gap:20px}.arr{display:none}.slide blockquote{font-size:19px}.qdots .dot{width:10px;height:10px}}
+
+.ilink{color:inherit;text-decoration:underline;text-decoration-color:var(--accent);text-underline-offset:3px}
+.btn-ghost{display:inline-block;margin-top:24px;background:transparent;color:var(--ink);border:1px solid var(--ink)}
+.btn-ghost:hover{background:var(--ink);color:#fff}
